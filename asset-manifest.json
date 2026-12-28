@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.d6d995ca.css",
-    "main.js": "/static/js/main.836aaab4.js",
+    "main.js": "/static/js/main.02118295.js",
     "static/media/Library.png": "/static/media/Library.faabe1816de7e4d4cff5.png",
     "static/media/brgysanroque.png": "/static/media/brgysanroque.0cb5279482fe8b3a826e.png",
     "static/media/tyer.jpg": "/static/media/tyer.c1c9f1f03a7e4b126fad.jpg",
@@ -10,10 +10,10 @@
     "static/media/Tyer_Mercado_Resume.pdf": "/static/media/Tyer_Mercado_Resume.bb48e1be1a5578fdd5a7.pdf",
     "index.html": "/index.html",
     "main.d6d995ca.css.map": "/static/css/main.d6d995ca.css.map",
-    "main.836aaab4.js.map": "/static/js/main.836aaab4.js.map"
+    "main.02118295.js.map": "/static/js/main.02118295.js.map"
   },
   "entrypoints": [
     "static/css/main.d6d995ca.css",
-    "static/js/main.836aaab4.js"
+    "static/js/main.02118295.js"
   ]
 }
