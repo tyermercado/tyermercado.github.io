@@ -1,35 +1,14 @@
 import React from "react";
 import { BsLinkedin, BsGithub } from "react-icons/bs";
 import { MdOutlineEmail } from "react-icons/md";
-import { HiOutlineLocationMarker } from "react-icons/hi";
+import CareerCard from "./CareerCard";
 
 const Sidebar = () => {
   return (
     <aside className="flex flex-col gap-5 lg:sticky lg:top-6">
-      {/* Dev Card — always dark */}
-      <div className="bg-[#18181b] rounded-2xl p-6 flex flex-col gap-5 min-h-[200px]">
-        <div className="flex justify-between text-[0.6rem] tracking-[0.15em] uppercase text-white/35 font-medium">
-          <span>PORTFOLIO</span>
-          <span>ACCESS CARD</span>
-        </div>
-        <div className="flex-1">
-          <span className="text-[0.62rem] tracking-[0.18em] uppercase text-blue-400 font-semibold block mb-2">
-            OPEN TO WORK
-          </span>
-          <h2 className="text-[2.8rem] font-extrabold tracking-[-0.04em] leading-none text-zinc-50">
-            TYER
-          </h2>
-          <p className="text-[0.65rem] tracking-[0.14em] uppercase text-white/35 mt-1">
-            SOFTWARE DEVELOPER
-          </p>
-        </div>
-        <div className="flex justify-between items-center text-[0.65rem] tracking-[0.1em] uppercase text-white/35">
-          <span className="flex items-center gap-1">
-            <HiOutlineLocationMarker className="text-[0.8rem]" />
-            Philippines
-          </span>
-          <span>2025</span>
-        </div>
+      {/* On smaller screens this card sits under About instead (see App.jsx) */}
+      <div className="hidden lg:block">
+        <CareerCard />
       </div>
 
       {/* Quick Contact */}

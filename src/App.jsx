@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Header from "./components/Header";
 import About from "./components/About";
+import CareerCard from "./components/CareerCard";
 import Experience from "./components/Experience";
 import Portfolio from "./components/Portfolio";
 import Contact from "./components/Contact";
@@ -39,6 +40,9 @@ const App = () => {
             <div className="grid grid-cols-1 lg:grid-cols-[1fr_290px] gap-5 mt-5 items-start pb-8">
               <main className="flex flex-col gap-5 min-w-0">
                 <FadeIn><About /></FadeIn>
+                <div className="lg:hidden">
+                  <FadeIn delay={0.05}><CareerCard /></FadeIn>
+                </div>
                 <FadeIn delay={0.05}><Experience /></FadeIn>
                 <FadeIn delay={0.1}><Portfolio /></FadeIn>
                 <FadeIn delay={0.1}><Contact /></FadeIn>
