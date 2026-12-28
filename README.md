@@ -8,14 +8,18 @@ Personal portfolio website of **Tyer Leinster G. Mercado**, a Junior Full-Stack 
 
 ## About
 
-I'm a full-stack developer specializing in building web applications using **Laravel, React, PHP, and Python**. I have hands-on experience with RESTful APIs, database design, and automated document systems. I write tested, maintainable code and leverage AI-assisted development to build efficiently.
+I'm a full-stack software developer. I build web systems with **Laravel and PHP**, Windows desktop apps with **C# and .NET**, and Android apps with **Flutter**. I write tested, maintainable code and leverage AI-assisted development to build efficiently.
 
 ---
 
 ## Tech Stack
 
-**Frontend:** HTML5, CSS3, Tailwind CSS, JavaScript, Bootstrap, React  
-**Backend:** Laravel, PHP, Python, Java, MySQL
+**Web:** Laravel, PHP, JavaScript, Tailwind CSS, HTML5, CSS3, Bootstrap  
+**Desktop & Mobile:** C#, .NET, WPF, Flutter, Dart  
+**Data & APIs:** MySQL, SQLite, Entity Framework Core, REST APIs  
+**AI & OCR:** Qwen3-VL, Ollama, vLLM, RunPod  
+**Testing & Tools:** Pest PHP, xUnit, MSTest, GitHub Actions, Git, Postman  
+**Also worked with:** React, TypeScript, Vue, PostgreSQL, SQL Server, Python, Java
 
 ---
 

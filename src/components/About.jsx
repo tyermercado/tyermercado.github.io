@@ -13,15 +13,18 @@ const About = () => {
             <strong className="text-gray-900 dark:text-zinc-50 font-semibold">
               Tyer Leinster G. Mercado
             </strong>
-            , a full-stack developer from Batangas, Philippines. I specialize in
-            building web applications using Laravel, PHP, React, and Python, with
-            hands-on experience in RESTful APIs, database design, and automated
-            document systems.
+            , a full-stack software developer from Batangas, Philippines. I build
+            web systems with Laravel and PHP, Windows desktop apps with C# and
+            .NET, and Android apps with Flutter. My recent work includes a
+            barangay management system, an offline-first app for health workers,
+            and AI-assisted OCR for historical records.
           </p>
           <p className="text-[0.9rem] text-gray-500 dark:text-zinc-400 leading-[1.85]">
-            I write tested, maintainable code and leverage AI-assisted development
-            to build efficiently. I'm a detail-oriented team player who's always
-            eager to learn and take on new challenges.
+            I started in data operations before moving into programming, so I care
+            about accurate data as much as working software. I write tested,
+            maintainable code and leverage AI-assisted development to build
+            efficiently. I'm a detail-oriented team player who's always eager to
+            learn and take on new challenges.
           </p>
         </div>
       </div>
