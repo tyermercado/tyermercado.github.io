@@ -20,7 +20,7 @@ const Sidebar = () => {
             TYER
           </h2>
           <p className="text-[0.65rem] tracking-[0.14em] uppercase text-white/35 mt-1">
-            WEB DEVELOPER
+            SOFTWARE DEVELOPER
           </p>
         </div>
         <div className="flex justify-between items-center text-[0.65rem] tracking-[0.1em] uppercase text-white/35">

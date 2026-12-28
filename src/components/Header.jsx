@@ -41,7 +41,7 @@ const Header = () => {
             </span>
             <span className="w-1 h-1 rounded-full bg-gray-300 dark:bg-zinc-600 inline-block" />
             <span className="text-[0.8rem] text-blue-500 dark:text-blue-400 font-medium">
-              AI | Web Developer
+              AI | Software Developer
             </span>
           </div>
 
