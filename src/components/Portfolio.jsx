@@ -22,7 +22,7 @@ const data = [
     url: "Flutter · Riverpod · Drift/SQLite",
     description:
       "Offline-first Android app for barangay health workers, in English and Filipino. Keeps household and health records in an encrypted local database and syncs them with a Laravel API.",
-    note: "Private project",
+    note: "Private company project",
   },
   {
     id: 6,
