@@ -80,7 +80,7 @@ const data = [
   },
 ];
 
-const INITIAL_COUNT = 3;
+const INITIAL_COUNT = 4;
 
 const Portfolio = () => {
   const [showAll, setShowAll] = useState(false);
@@ -161,7 +161,7 @@ const Portfolio = () => {
               </div>
             </article>
           ))}
-          <div className={`flex items-center justify-center py-2 ${showAll ? "sm:col-span-2" : ""}`}>
+          <div className="flex justify-center sm:col-span-2 py-2">
             <button
               type="button"
               className="btn"
