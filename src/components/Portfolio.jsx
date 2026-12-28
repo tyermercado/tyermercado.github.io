@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useRef, useState } from "react";
 import { FiClock, FiFileText, FiSmartphone, FiUsers } from "react-icons/fi";
 import IMG1 from "../assets/Library.png";
 import IMG2 from "../assets/sneakers_ecommerce.png";
@@ -80,15 +80,27 @@ const data = [
   },
 ];
 
+const INITIAL_COUNT = 3;
+
 const Portfolio = () => {
+  const [showAll, setShowAll] = useState(false);
+  const sectionRef = useRef(null);
+  const projects = showAll ? data : data.slice(0, INITIAL_COUNT);
+
+  const toggleShowAll = () => {
+    // Going back to the short list would otherwise leave the visitor further down the page.
+    if (showAll) sectionRef.current?.scrollIntoView();
+    setShowAll(!showAll);
+  };
+
   return (
-    <section id="portfolio">
+    <section id="portfolio" ref={sectionRef}>
       <div className="section-card">
         <div>
           <h5 className="section-label">Recent Projects</h5>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          {data.map(({ id, image, icon: Icon, title, url, description, github, demo, note }) => (
+        <div id="project-list" className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {projects.map(({ id, image, icon: Icon, title, url, description, github, demo, note }) => (
             <article
               key={id}
               className="flex flex-col border border-black/[0.08] dark:border-white/[0.08] rounded-xl overflow-hidden bg-gray-50 dark:bg-zinc-800 hover:border-blue-500 dark:hover:border-blue-400 hover:-translate-y-0.5 hover:shadow-md dark:hover:shadow-none transition-all duration-200"
@@ -149,6 +161,17 @@ const Portfolio = () => {
               </div>
             </article>
           ))}
+          <div className={`flex items-center justify-center py-2 ${showAll ? "sm:col-span-2" : ""}`}>
+            <button
+              type="button"
+              className="btn"
+              onClick={toggleShowAll}
+              aria-expanded={showAll}
+              aria-controls="project-list"
+            >
+              {showAll ? "Show less" : "See all"}
+            </button>
+          </div>
         </div>
       </div>
     </section>
