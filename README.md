@@ -17,7 +17,7 @@ I'm a full-stack software developer. I build web systems with **Laravel and PHP*
 **Web:** Laravel, PHP, JavaScript, Tailwind CSS, HTML5, CSS3, Bootstrap  
 **Desktop & Mobile:** C#, .NET, WPF, Flutter, Dart  
 **Data & APIs:** MySQL, SQLite, Entity Framework Core, REST APIs  
-**AI & OCR:** Qwen3-VL, Ollama, vLLM, RunPod  
+**AI & OCR:** Claude, Codex, Qwen3-VL, Ollama, vLLM, RunPod  
 **Testing & Tools:** Pest PHP, xUnit, MSTest, GitHub Actions, Git, Postman  
 **Also worked with:** React, TypeScript, Vue, PostgreSQL, SQL Server, Python, Java
 

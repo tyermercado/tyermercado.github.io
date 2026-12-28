@@ -15,7 +15,7 @@ const groups = [
   },
   {
     title: "AI & OCR",
-    skills: ["Qwen3-VL", "Ollama", "vLLM", "RunPod"],
+    skills: ["Claude", "Codex", "Qwen3-VL", "Ollama", "vLLM", "RunPod"],
   },
   {
     title: "Testing & Tools",
