@@ -23,7 +23,11 @@ I'm a full-stack developer specializing in building web applications using **Lar
 
 | Project | Description | Link |
 |---------|-------------|------|
-| Barangay San Roque Web Portal | Laravel-based website and admin system for publishing announcements, managing document requests, and showcasing officials | [barangaysanroque.com](https://barangaysanroque.com) |
+| Barangay San Roque Web Portal | Laravel-based website and admin system for announcements, events, and resident document requests | [barangaysanroque.com](https://barangaysanroque.com) |
+| San Roque BHW Connect | Offline-first Flutter Android app for barangay health workers, in English and Filipino | Private |
+| Historical Records OCR | .NET 8 WPF app that reads scanned historical records with a vision-language model | Private |
+| Attendance Validator | .NET 10 WPF app that compares biometric scans with time records | Private |
+| Workforce & Time Tracking System | Team-built React/Tauri client and .NET 8 API; contributed features to both | Private |
 | G-Soles | E-commerce site for curated resell sneakers | [GitHub](https://github.com/tyermercado/sneakers-eCommerce) |
 | Bicycle E-Commerce | Browse bicycle parts and accessories | [GitHub](https://github.com/tyermercado/bicycleEcommerce) |
 | Library Management System | XML/XSLT-based book borrowing tracker | [GitHub](https://github.com/tyermercado/Library-management-system) |
